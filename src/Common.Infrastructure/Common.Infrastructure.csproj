@@ -19,6 +19,10 @@
 	<PackageReference Include="MassTransit.RabbitMQ" />
 	<PackageReference Include="Microsoft.AspNetCore.Authentication.JwtBearer" />
 	<PackageReference Include="Microsoft.AspNetCore.Mvc.NewtonsoftJson" />
+	<!-- Security pins: lifts transitive Microsoft.AspNetCore.WebUtilities (via Serilog.Enrichers.ClientInfo) and
+	     Microsoft.Bcl.Cryptography (via Microsoft.IdentityModel.Tokens) past CVE-2026-118750 and CVE-2026-128145. -->
+	<PackageReference Include="Microsoft.AspNetCore.WebUtilities" />
+	<PackageReference Include="Microsoft.Bcl.Cryptography" />
 	<PackageReference Include="Microsoft.Azure.Cosmos" />
 	<PackageReference Include="Microsoft.EntityFrameworkCore" />
 	<PackageReference Include="Microsoft.Extensions.Diagnostics.HealthChecks.EntityFrameworkCore" />
